@@ -1,0 +1,6 @@
+[
+ {"tool": "hub_call", "args": {"asset_id": "chest", "stage": "texture", "tool": "apply_smart_material", "arguments": {"material_name": "Wood Chest Stylized"}}},
+ {"tool": "hub_call", "args": {"asset_id": "chest", "stage": "texture", "tool": "list_layers", "arguments": {}}},
+ {"tool": "stage_run", "args": {"asset_id": "chest", "stage": "texture"}},
+ {"tool": "stage_review", "label": "texture_v1_review", "args": {"asset_id": "chest", "stage": "texture"}}
+]

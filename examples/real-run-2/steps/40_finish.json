@@ -1,0 +1,4 @@
+[
+ {"tool": "stage_approve", "args": {"asset_id": "chest", "stage": "engine", "comment": "Godot で表示OK（実機テスト 2 回目）"}},
+ {"tool": "review_sheet", "label": "review_sheet", "args": {"asset_id": "chest"}}
+]

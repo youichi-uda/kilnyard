@@ -1,0 +1,5 @@
+[
+ {"tool": "stage_begin", "args": {"asset_id": "chest", "stage": "engine"}},
+ {"tool": "stage_run", "args": {"asset_id": "chest", "stage": "engine"}},
+ {"tool": "stage_review", "label": "engine_review", "args": {"asset_id": "chest", "stage": "engine"}}
+]

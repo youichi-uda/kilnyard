@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/workspace/
+/build/
+/dist/
+*.egg-info/
+/_realrun/
+
+# large video files: attached to the GitHub Release instead (see examples/video/README.md)
+/examples/video/*.mp4
+/examples/video/raw/*.mp4
+/examples/video/raw/*.png
+/release/

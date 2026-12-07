@@ -1,0 +1,1189 @@
+{
+  "schema": "kilnyard.manifest/0.1",
+  "asset_id": "treasure-chest",
+  "brief": "古い木の宝箱。鉄の帯と錠前、角は擦り減っている",
+  "target_engine": "godot",
+  "created_at": "2026-12-07T08:00:58+00:00",
+  "updated_at": "2026-12-07T08:01:04+00:00",
+  "conventions": {
+    "units": "meter",
+    "up_axis": "Y",
+    "normal_map": "OpenGL",
+    "model_format": "glb",
+    "texture_names": [
+      "BaseColor",
+      "Normal",
+      "ORM",
+      "Emissive",
+      "Opacity"
+    ],
+    "orm_packing": {
+      "R": "AO",
+      "G": "Roughness",
+      "B": "Metallic"
+    }
+  },
+  "brief_file": {
+    "path": "00-brief/brief.md",
+    "sha256": "cd181dad3f4f14f3042521a9da4e9356cc0f3e93ea5dd5605676ce574e01be1d"
+  },
+  "stages": {
+    "model": {
+      "status": "approved",
+      "current_version": 2,
+      "versions": [
+        {
+          "version": 1,
+          "status": "revised",
+          "reason": "start",
+          "based_on": null,
+          "dir": "10-model/v1",
+          "started_at": "2026-12-07T08:00:58+00:00",
+          "finished_at": "2026-12-07T08:01:00+00:00",
+          "adapter": {
+            "name": "blender_pro",
+            "server": "blender_pro",
+            "app": "blender",
+            "server_info": {
+              "name": "blender-mcp-pro-mock",
+              "version": "1.30.0",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "4.5.0",
+            "supported": "Blender MCP Pro 1.3.x, Blender 4.0+ (start the server with BLENDER_MCP_PRO_EAGER=1)"
+          },
+          "inputs": [],
+          "outputs": [
+            {
+              "role": "glb",
+              "path": "10-model/v1/treasure-chest.glb",
+              "sha256": "fba6fd2a28be8b0d394503cc75ad0467d2632489ef2cd967f7ea6b875fc37c91",
+              "bytes": 1896,
+              "format": "glTF 2.0 binary",
+              "up_axis": "Y",
+              "units": "m"
+            },
+            {
+              "role": "fbx",
+              "path": "10-model/v1/treasure-chest.fbx",
+              "sha256": "3aab1033f49e99fec827e89bed14c3b651b79a3ad12e7301da597068e1e93b60",
+              "bytes": 28,
+              "format": "FBX",
+              "purpose": "Painter input"
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "10-model/v1/start.blend",
+              "sha256": "5faefa6a838fb8d6c69e520146666176cce3219ed34cad6cf82c438ca8adf6a0",
+              "bytes": 15,
+              "app": "blender",
+              "at": "2026-12-07T08:00:59+00:00"
+            },
+            "result": {
+              "role": "result",
+              "path": "10-model/v1/result.blend",
+              "sha256": "908fc2c6f797e42fc3bf9d6dc71f246b1c14fa00b1ffdb5c4aed9c51642e1d55",
+              "bytes": 77,
+              "app": "blender",
+              "at": "2026-12-07T08:01:00+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "mesh.triangles",
+              "status": "pass",
+              "message": "12 triangles (budget 2000)",
+              "values": {
+                "triangles": 12,
+                "budget": 2000
+              }
+            },
+            {
+              "id": "mesh.objects",
+              "status": "pass",
+              "message": "1 mesh object",
+              "values": {
+                "objects": [
+                  "Chest"
+                ]
+              }
+            },
+            {
+              "id": "mesh.uv",
+              "status": "pass",
+              "message": "UV area 1.000 of 0-1 space",
+              "values": {
+                "uv_area": 1.0,
+                "outside_ratio": 0.0,
+                "degenerate_ratio": 0.0
+              }
+            },
+            {
+              "id": "orient.scale",
+              "status": "pass",
+              "message": "bounding box 0.800 x 0.500 x 0.500 m (X x Y-up x Z), expected longest side 0.05-5.0 m",
+              "values": {
+                "size_m": [
+                  0.8,
+                  0.5,
+                  0.5
+                ],
+                "min": [
+                  -0.4,
+                  0.0,
+                  -0.25
+                ],
+                "max": [
+                  0.4,
+                  0.5,
+                  0.25
+                ]
+              }
+            },
+            {
+              "id": "orient.up_axis",
+              "status": "pass",
+              "message": "lowest point y=0.000 m",
+              "values": {
+                "rest_y": 0.0
+              }
+            },
+            {
+              "id": "orient.normals",
+              "status": "pass",
+              "message": "100% of faces point away from the centre; 100% of faces agree with their vertex normals",
+              "values": {
+                "outward_ratio": 1.0,
+                "normal_agreement": 1.0
+              }
+            },
+            {
+              "id": "app.export_info",
+              "status": "pass",
+              "message": "values reported by Blender",
+              "values": {
+                "object": "Chest",
+                "triangles": 12,
+                "uv_layers": [
+                  "UVMap"
+                ],
+                "dimensions": [
+                  0.8,
+                  0.5,
+                  0.5
+                ],
+                "blender": "4.5.0"
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "viewport",
+              "path": "10-model/v1/viewport.png",
+              "sha256": "23905c9bcdbf72a8597b50b6b9714c20a4073b48d8abd082efc6e7c37789d2c2",
+              "bytes": 1693
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:01:00+00:00",
+              "by": "human",
+              "kind": "revise",
+              "text": "蓋をもう少し丸く"
+            }
+          ],
+          "approval": null,
+          "error": null
+        },
+        {
+          "version": 2,
+          "status": "approved",
+          "reason": "revise",
+          "based_on": 1,
+          "dir": "10-model/v2",
+          "started_at": "2026-12-07T08:01:00+00:00",
+          "finished_at": "2026-12-07T08:01:00+00:00",
+          "adapter": {
+            "name": "blender_pro",
+            "server": "blender_pro",
+            "app": "blender",
+            "server_info": {
+              "name": "blender-mcp-pro-mock",
+              "version": "1.30.0",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "4.5.0",
+            "supported": "Blender MCP Pro 1.3.x, Blender 4.0+ (start the server with BLENDER_MCP_PRO_EAGER=1)"
+          },
+          "inputs": [],
+          "outputs": [
+            {
+              "role": "glb",
+              "path": "10-model/v2/treasure-chest.glb",
+              "sha256": "6770d217e323f1e0dd799f0d7eff561890ac619cf13c9e18c17d433dfda8a6f4",
+              "bytes": 1896,
+              "format": "glTF 2.0 binary",
+              "up_axis": "Y",
+              "units": "m"
+            },
+            {
+              "role": "fbx",
+              "path": "10-model/v2/treasure-chest.fbx",
+              "sha256": "3aab1033f49e99fec827e89bed14c3b651b79a3ad12e7301da597068e1e93b60",
+              "bytes": 28,
+              "format": "FBX",
+              "purpose": "Painter input"
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "10-model/v2/start.blend",
+              "sha256": "908fc2c6f797e42fc3bf9d6dc71f246b1c14fa00b1ffdb5c4aed9c51642e1d55",
+              "bytes": 77,
+              "app": "blender",
+              "at": "2026-12-07T08:01:00+00:00"
+            },
+            "result": {
+              "role": "result",
+              "path": "10-model/v2/result.blend",
+              "sha256": "5494291c899399d3a98d445c7c9c7ae23f16a704f57cdf1e9d11db4b6ce18964",
+              "bytes": 78,
+              "app": "blender",
+              "at": "2026-12-07T08:01:00+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "mesh.triangles",
+              "status": "pass",
+              "message": "12 triangles (budget 2000)",
+              "values": {
+                "triangles": 12,
+                "budget": 2000
+              }
+            },
+            {
+              "id": "mesh.objects",
+              "status": "pass",
+              "message": "1 mesh object",
+              "values": {
+                "objects": [
+                  "Chest"
+                ]
+              }
+            },
+            {
+              "id": "mesh.uv",
+              "status": "pass",
+              "message": "UV area 1.000 of 0-1 space",
+              "values": {
+                "uv_area": 1.0,
+                "outside_ratio": 0.0,
+                "degenerate_ratio": 0.0
+              }
+            },
+            {
+              "id": "orient.scale",
+              "status": "pass",
+              "message": "bounding box 0.800 x 0.650 x 0.500 m (X x Y-up x Z), expected longest side 0.05-5.0 m",
+              "values": {
+                "size_m": [
+                  0.8,
+                  0.65,
+                  0.5
+                ],
+                "min": [
+                  -0.4,
+                  0.0,
+                  -0.25
+                ],
+                "max": [
+                  0.4,
+                  0.65,
+                  0.25
+                ]
+              }
+            },
+            {
+              "id": "orient.up_axis",
+              "status": "pass",
+              "message": "lowest point y=0.000 m",
+              "values": {
+                "rest_y": 0.0
+              }
+            },
+            {
+              "id": "orient.normals",
+              "status": "pass",
+              "message": "100% of faces point away from the centre; 100% of faces agree with their vertex normals",
+              "values": {
+                "outward_ratio": 1.0,
+                "normal_agreement": 1.0
+              }
+            },
+            {
+              "id": "app.export_info",
+              "status": "pass",
+              "message": "values reported by Blender",
+              "values": {
+                "object": "Chest",
+                "triangles": 12,
+                "uv_layers": [
+                  "UVMap"
+                ],
+                "dimensions": [
+                  0.8,
+                  0.65,
+                  0.5
+                ],
+                "blender": "4.5.0"
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "viewport",
+              "path": "10-model/v2/viewport.png",
+              "sha256": "cef907c4527aaa9bb94e88075572cde86ca35dfde09fe5e1c9be7a1475a2a34a",
+              "bytes": 1693
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:01:00+00:00",
+              "by": "human",
+              "kind": "request",
+              "text": "蓋をもう少し丸く"
+            },
+            {
+              "at": "2026-12-07T08:01:00+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "restored result checkpoint of v1 (10-model/v1/result.blend)"
+            },
+            {
+              "at": "2026-12-07T08:01:00+00:00",
+              "by": "human",
+              "kind": "approve",
+              "text": "OK"
+            }
+          ],
+          "approval": {
+            "at": "2026-12-07T08:01:00+00:00",
+            "by": "human",
+            "comment": "OK"
+          },
+          "error": null
+        }
+      ]
+    },
+    "texture": {
+      "status": "approved",
+      "current_version": 1,
+      "versions": [
+        {
+          "version": 1,
+          "status": "approved",
+          "reason": "start",
+          "based_on": null,
+          "dir": "20-texture/v1",
+          "started_at": "2026-12-07T08:01:00+00:00",
+          "finished_at": "2026-12-07T08:01:02+00:00",
+          "adapter": {
+            "name": "painter_pro",
+            "server": "painter_pro",
+            "app": "painter",
+            "server_info": {
+              "name": "painter-mcp-pro-mock",
+              "version": "1.30.0",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "11.0.2",
+            "supported": "MCP Pro for Painter 1.3.x (mode 'default' or 'full'), Painter 11.0+"
+          },
+          "inputs": [
+            {
+              "role": "fbx",
+              "path": "10-model/v2/treasure-chest.fbx",
+              "sha256": "3aab1033f49e99fec827e89bed14c3b651b79a3ad12e7301da597068e1e93b60",
+              "bytes": 28,
+              "from_stage": "model",
+              "from_version": 2
+            }
+          ],
+          "outputs": [
+            {
+              "role": "tex.BaseColor",
+              "path": "20-texture/v1/textures/treasure-chest_BaseColor.png",
+              "sha256": "3c9c70f90171355d95dc41983391b25da23ec18ff094516145dc366eb2edf17e",
+              "bytes": 5338,
+              "map": "BaseColor",
+              "convention": null,
+              "packing": null
+            },
+            {
+              "role": "tex.Normal",
+              "path": "20-texture/v1/textures/treasure-chest_Normal.png",
+              "sha256": "9f434a0f8f97d5cd291c118eceb20bcaff796e8ba49034620802353fdbf77242",
+              "bytes": 5334,
+              "map": "Normal",
+              "convention": "OpenGL",
+              "packing": null
+            },
+            {
+              "role": "tex.ORM",
+              "path": "20-texture/v1/textures/treasure-chest_ORM.png",
+              "sha256": "1ea2af0d27ac0fb09a4ae4db6ba365ccc4ad8325a58eb16d54aa0c07cf4f5ee7",
+              "bytes": 5339,
+              "map": "ORM",
+              "convention": null,
+              "packing": {
+                "R": "AO",
+                "G": "Roughness",
+                "B": "Metallic"
+              }
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "20-texture/v1/start.spp",
+              "sha256": "4b311ad16f694f627a56359a315a536a809a65ab83aabc694ec81496192f6c7f",
+              "bytes": 190,
+              "app": "painter",
+              "at": "2026-12-07T08:01:02+00:00"
+            },
+            "result": {
+              "role": "result",
+              "path": "20-texture/v1/result.spp",
+              "sha256": "5a4c93bb89fe3d80f170bc5679da408f7d71159597a019a2cd9df40515164302",
+              "bytes": 200,
+              "app": "painter",
+              "at": "2026-12-07T08:01:02+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "tex.present",
+              "status": "pass",
+              "message": "all required maps present ['BaseColor', 'Normal', 'ORM']",
+              "values": {
+                "present": [
+                  "BaseColor",
+                  "Normal",
+                  "ORM"
+                ],
+                "missing": []
+              }
+            },
+            {
+              "id": "tex.naming",
+              "status": "pass",
+              "message": "names follow treasure-chest_<Map>.png",
+              "values": {
+                "source_names": {
+                  "BaseColor": "DefaultMaterial_baseColor.png",
+                  "Normal": "DefaultMaterial_normal.png",
+                  "ORM": "DefaultMaterial_occlusionRoughnessMetallic.png"
+                }
+              }
+            },
+            {
+              "id": "tex.resolution",
+              "status": "pass",
+              "message": "1024x1024, power of two",
+              "values": {
+                "sizes": {
+                  "BaseColor": [
+                    1024,
+                    1024
+                  ],
+                  "Normal": [
+                    1024,
+                    1024
+                  ],
+                  "ORM": [
+                    1024,
+                    1024
+                  ]
+                },
+                "modes": {
+                  "BaseColor": "RGB",
+                  "Normal": "RGB",
+                  "ORM": "RGB"
+                }
+              }
+            },
+            {
+              "id": "tex.orm_channels",
+              "status": "pass",
+              "message": "mean AO 0.90, roughness 0.71, metallic 0.08",
+              "values": {
+                "mean_ao": 0.902,
+                "mean_roughness": 0.706,
+                "mean_metallic": 0.078
+              }
+            },
+            {
+              "id": "tex.normal_map",
+              "status": "pass",
+              "message": "mean blue 1.00",
+              "values": {
+                "convention": "OpenGL",
+                "mean_blue": 1.0
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "painter_preview",
+              "path": "20-texture/v1/painter_preview.png",
+              "sha256": "ee579ec5f40cad5d2fffb0633aec2d5f248db7e71b78e74c11891b220958ee00",
+              "bytes": 1643
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:01:02+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "project created and baked at 1024px"
+            },
+            {
+              "at": "2026-12-07T08:01:02+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "Painter preset: glTF PBR Metal Roughness"
+            }
+          ],
+          "approval": {
+            "at": "2026-12-07T08:01:02+00:00",
+            "by": "human",
+            "comment": ""
+          },
+          "error": null
+        }
+      ]
+    },
+    "engine": {
+      "status": "approved",
+      "current_version": 1,
+      "versions": [
+        {
+          "version": 1,
+          "status": "approved",
+          "reason": "start",
+          "based_on": null,
+          "dir": "40-engine/v1",
+          "started_at": "2026-12-07T08:01:02+00:00",
+          "finished_at": "2026-12-07T08:01:04+00:00",
+          "adapter": {
+            "name": "godot_pro",
+            "server": "godot_pro",
+            "app": "godot",
+            "server_info": {
+              "name": "godot-mcp-pro-mock",
+              "version": "1.30.0",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "4.5.1.stable",
+            "supported": "Godot MCP Pro 1.18.x, Godot 4.4-4.7"
+          },
+          "inputs": [
+            {
+              "role": "glb",
+              "path": "10-model/v2/treasure-chest.glb",
+              "sha256": "6770d217e323f1e0dd799f0d7eff561890ac619cf13c9e18c17d433dfda8a6f4",
+              "bytes": 1896,
+              "from_stage": "model",
+              "from_version": 2
+            },
+            {
+              "role": "tex.BaseColor",
+              "path": "20-texture/v1/textures/treasure-chest_BaseColor.png",
+              "sha256": "3c9c70f90171355d95dc41983391b25da23ec18ff094516145dc366eb2edf17e",
+              "bytes": 5338,
+              "from_stage": "texture",
+              "from_version": 1
+            },
+            {
+              "role": "tex.Normal",
+              "path": "20-texture/v1/textures/treasure-chest_Normal.png",
+              "sha256": "9f434a0f8f97d5cd291c118eceb20bcaff796e8ba49034620802353fdbf77242",
+              "bytes": 5334,
+              "from_stage": "texture",
+              "from_version": 1
+            },
+            {
+              "role": "tex.ORM",
+              "path": "20-texture/v1/textures/treasure-chest_ORM.png",
+              "sha256": "1ea2af0d27ac0fb09a4ae4db6ba365ccc4ad8325a58eb16d54aa0c07cf4f5ee7",
+              "bytes": 5339,
+              "from_stage": "texture",
+              "from_version": 1
+            }
+          ],
+          "outputs": [
+            {
+              "role": "material",
+              "path": "40-engine/v1/treasure-chest_mat.tres",
+              "sha256": "c517d0861bd1bbe4037b8a03cdeb63d242806cbda6023cd6ec6c5f6ab005949f",
+              "bytes": 761,
+              "res_path": "res://kilnyard/treasure-chest/treasure-chest_mat.tres"
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "40-engine/v1/start_backup.zip",
+              "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+              "bytes": 22,
+              "app": "godot",
+              "at": "2026-12-07T08:01:04+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "engine.import",
+              "status": "pass",
+              "message": "imported 4 files",
+              "values": {
+                "imported": [
+                  "treasure-chest.glb",
+                  "treasure-chest_BaseColor.png",
+                  "treasure-chest_Normal.png",
+                  "treasure-chest_ORM.png"
+                ],
+                "rescans": 1
+              }
+            },
+            {
+              "id": "engine.material",
+              "status": "pass",
+              "message": "StandardMaterial3D: albedo, normal (OpenGL), ORM R=AO G=Rough B=Metal",
+              "values": {
+                "material": "res://kilnyard/treasure-chest/treasure-chest_mat.tres"
+              }
+            },
+            {
+              "id": "engine.scene",
+              "status": "pass",
+              "message": "preview scene res://kilnyard/treasure-chest/treasure-chest_preview.tscn",
+              "values": {
+                "scene_res": "res://kilnyard/treasure-chest/treasure-chest_preview.tscn",
+                "node": "treasure-chest"
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "godot_editor",
+              "path": "40-engine/v1/godot_editor.png",
+              "sha256": "d7beebac52a4d5903c0e317bfc500b890940ce38f79792bdff4e586360690806",
+              "bytes": 2116
+            }
+          ],
+          "notes": [],
+          "approval": {
+            "at": "2026-12-07T08:01:04+00:00",
+            "by": "human",
+            "comment": ""
+          },
+          "error": null,
+          "engine": {
+            "project_dir": "<tmp>\\godot_project",
+            "glb_res": "res://kilnyard/treasure-chest/treasure-chest.glb",
+            "material_res": "res://kilnyard/treasure-chest/treasure-chest_mat.tres",
+            "maps_res": {
+              "BaseColor": "res://kilnyard/treasure-chest/treasure-chest_BaseColor.png",
+              "Normal": "res://kilnyard/treasure-chest/treasure-chest_Normal.png",
+              "ORM": "res://kilnyard/treasure-chest/treasure-chest_ORM.png"
+            },
+            "scene_res": "res://kilnyard/treasure-chest/treasure-chest_preview.tscn",
+            "imported": {
+              "imported": [
+                "treasure-chest.glb",
+                "treasure-chest_BaseColor.png",
+                "treasure-chest_Normal.png",
+                "treasure-chest_ORM.png"
+              ],
+              "rescans": 1
+            }
+          }
+        }
+      ]
+    }
+  },
+  "review_sheet": {
+    "path": "30-review/sheet.png",
+    "sha256": "4e6581d76fcb83dff51e277d13143d38c475ec1ca3ec679a68a8a68950e35872",
+    "at": "2026-12-07T08:01:04+00:00"
+  },
+  "log": [
+    {
+      "at": "2026-12-07T08:00:59+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\n__result__ = {'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "app version"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:00:59+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<tmp>/work/treasure-chest/10-model/v1/start.blend', copy=True)\n__result__ = {'saved': '<tmp>/work/treasure-chest/10-model/v1/start.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "create_object",
+      "arguments": {
+        "type": "CUBE",
+        "name": "Chest",
+        "size": [
+          0.8,
+          0.5,
+          0.5
+        ]
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "import os\nos.remove('C:/x')"
+      },
+      "ok": false,
+      "blocked": true,
+      "duration_ms": 0,
+      "error": "blocked by the hub's script rules (static check, not a guarantee): call os.remove(). Use the dedicated tools, or ask the human to change [guard] in hub.toml."
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nname = 'Chest'\nobj = bpy.data.objects.get(name)\nif obj is None:\n    meshes = [o.name for o in bpy.data.objects if o.type == 'MESH']\n    raise RuntimeError('object %r not found; mesh objects: %r' % (name, meshes))\nif obj.type != 'MESH':\n    raise RuntimeError('object %r is %s, not MESH' % (name, obj.type))\nif bpy.context.object and bpy.context.object.mode != 'OBJECT':\n    bpy.ops.object.mode_set(mode='OBJECT')\nbpy.ops.object.select_all(action='DESELECT')\nobj.select_set(True)\nbpy.context.view_layer.objects.active = obj\nbpy.ops.export_scene.gltf(filepath='<tmp>/work/treasure-chest/10-model/v1/treasure-chest.glb', use_selection=True, export_format='GLB',\n                          export_yup=True, export_apply=True)\nbpy.ops.export_scene.fbx(filepath='<tmp>/work/treasure-chest/10-model/v1/treasure-chest.fbx', use_selection=True, apply_unit_scale=True,\n                         apply_scale_options='FBX_SCALE_ALL', axis_forward='-Z', axis_up='Y',\n                         mesh_smooth_type='FACE', use_mesh_modifiers=True)\nme = obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh()\ntris = sum(len(p.vertices) - 2 for p in me.polygons)\n__result__ = {'object': obj.name, 'triangles': tris, 'uv_layers': [u.name for u in me.uv_layers],\n          'dimensions': list(obj.dimensions), 'scale': list(obj.scale),\n          'unit_scale': bpy.context.scene.unit_settings.scale_length,\n          'blender': bpy.app.version_string}\nobj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh_clear()\n",
+        "_hub_purpose": "export glb+fbx"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "get_viewport_screenshot",
+      "arguments": {
+        "filepath": "<tmp>\\work\\treasure-chest\\10-model\\v1\\viewport.png",
+        "_hub_purpose": "screenshot"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 15
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<tmp>/work/treasure-chest/10-model/v1/result.blend', copy=True)\n__result__ = {'saved': '<tmp>/work/treasure-chest/10-model/v1/result.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.open_mainfile(filepath='<tmp>/work/treasure-chest/10-model/v1/result.blend', load_ui=False)\n__result__ = {'opened': '<tmp>/work/treasure-chest/10-model/v1/result.blend'}\n",
+        "_hub_purpose": "restore checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<tmp>/work/treasure-chest/10-model/v2/start.blend', copy=True)\n__result__ = {'saved': '<tmp>/work/treasure-chest/10-model/v2/start.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "set_transform",
+      "arguments": {
+        "object_name": "Chest",
+        "scale": [
+          1.0,
+          1.3,
+          1.0
+        ]
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 16
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nname = 'Chest'\nobj = bpy.data.objects.get(name)\nif obj is None:\n    meshes = [o.name for o in bpy.data.objects if o.type == 'MESH']\n    raise RuntimeError('object %r not found; mesh objects: %r' % (name, meshes))\nif obj.type != 'MESH':\n    raise RuntimeError('object %r is %s, not MESH' % (name, obj.type))\nif bpy.context.object and bpy.context.object.mode != 'OBJECT':\n    bpy.ops.object.mode_set(mode='OBJECT')\nbpy.ops.object.select_all(action='DESELECT')\nobj.select_set(True)\nbpy.context.view_layer.objects.active = obj\nbpy.ops.export_scene.gltf(filepath='<tmp>/work/treasure-chest/10-model/v2/treasure-chest.glb', use_selection=True, export_format='GLB',\n                          export_yup=True, export_apply=True)\nbpy.ops.export_scene.fbx(filepath='<tmp>/work/treasure-chest/10-model/v2/treasure-chest.fbx', use_selection=True, apply_unit_scale=True,\n                         apply_scale_options='FBX_SCALE_ALL', axis_forward='-Z', axis_up='Y',\n                         mesh_smooth_type='FACE', use_mesh_modifiers=True)\nme = obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh()\ntris = sum(len(p.vertices) - 2 for p in me.polygons)\n__result__ = {'object': obj.name, 'triangles': tris, 'uv_layers': [u.name for u in me.uv_layers],\n          'dimensions': list(obj.dimensions), 'scale': list(obj.scale),\n          'unit_scale': bpy.context.scene.unit_settings.scale_length,\n          'blender': bpy.app.version_string}\nobj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh_clear()\n",
+        "_hub_purpose": "export glb+fbx"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "get_viewport_screenshot",
+      "arguments": {
+        "filepath": "<tmp>\\work\\treasure-chest\\10-model\\v2\\viewport.png",
+        "_hub_purpose": "screenshot"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:00+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<tmp>/work/treasure-chest/10-model/v2/result.blend', copy=True)\n__result__ = {'saved': '<tmp>/work/treasure-chest/10-model/v2/result.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:01+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "get_painter_version",
+      "arguments": {
+        "_hub_purpose": "app version"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "close_project",
+      "arguments": {},
+      "ok": false,
+      "blocked": false,
+      "duration_ms": 0,
+      "error": "painter_pro.close_project: no project open"
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "create_project",
+      "arguments": {
+        "mesh_path": "<tmp>\\work\\treasure-chest\\10-model\\v2\\treasure-chest.fbx",
+        "default_resolution": 1024,
+        "normal_map_format": "OpenGL",
+        "wait_until_ready": true,
+        "timeout_seconds": 180,
+        "_hub_purpose": "create project from approved model"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "bake_mesh_maps_async",
+      "arguments": {
+        "output_size": 1024,
+        "_hub_purpose": "bake mesh maps"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "wait_for_bake_complete",
+      "arguments": {
+        "timeout_seconds": 600,
+        "_hub_purpose": "wait for bake"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "save_project_as",
+      "arguments": {
+        "project_path": "<tmp>\\work\\treasure-chest\\20-texture\\v1\\start.spp",
+        "_hub_purpose": "checkpoint (start)"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 16
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "apply_smart_material",
+      "arguments": {
+        "material_name": "Wood Old"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "save_project_copy",
+      "arguments": {
+        "file_path": "<tmp>\\work\\treasure-chest\\20-texture\\v1\\result.spp",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "export_for_godot",
+      "arguments": {
+        "output_path": "<tmp>\\work\\treasure-chest\\20-texture\\v1\\painter_export",
+        "version": 4,
+        "format": "png",
+        "bit_depth": "8",
+        "_hub_purpose": "export textures"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 62
+    },
+    {
+      "at": "2026-12-07T08:01:02+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "take_viewport_screenshot",
+      "arguments": {
+        "output_path": "<tmp>\\work\\treasure-chest\\20-texture\\v1\\painter_preview.png",
+        "_hub_purpose": "preview image"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "get_project_info",
+      "arguments": {
+        "_hub_purpose": "app version"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "reload_project",
+      "arguments": {
+        "_hub_purpose": "rescan filesystem"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 15
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "create_scene",
+      "arguments": {
+        "path": "res://kilnyard/treasure-chest/treasure-chest_preview.tscn",
+        "root_type": "Node3D",
+        "root_name": "TreasureChestPreview",
+        "force": true,
+        "_hub_purpose": "preview scene"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 15
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "open_scene",
+      "arguments": {
+        "path": "res://kilnyard/treasure-chest/treasure-chest_preview.tscn",
+        "_hub_purpose": "open preview scene"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "add_mesh_instance",
+      "arguments": {
+        "mesh_file": "res://kilnyard/treasure-chest/treasure-chest.glb",
+        "name": "treasure-chest",
+        "_hub_purpose": "place model"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 16
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "execute_editor_script",
+      "arguments": {
+        "code": "var root = EditorInterface.get_edited_scene_root()\nvar n = root.get_node_or_null(\"treasure-chest\")\nif n == null:\n\t_mcp_print(\"missing node treasure-chest\")\nelse:\n\tn.material_override = load(\"res://kilnyard/treasure-chest/treasure-chest_mat.tres\")\n\t_mcp_print(\"material set\")\n",
+        "_hub_purpose": "assign ORM material"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "save_scene",
+      "arguments": {
+        "path": "res://kilnyard/treasure-chest/treasure-chest_preview.tscn",
+        "_hub_purpose": "save preview scene"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "show_editor_dock",
+      "arguments": {
+        "name": "3D",
+        "_hub_purpose": "show 3D view"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 16
+    },
+    {
+      "at": "2026-12-07T08:01:04+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "get_editor_screenshot",
+      "arguments": {
+        "save_path": "res://kilnyard/.hub_screens/treasure-chest_v1.png",
+        "_hub_purpose": "editor screenshot"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 16
+    }
+  ]
+}

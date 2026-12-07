@@ -1,0 +1,5 @@
+[
+ {"tool": "pipeline_start", "args": {"brief": "古い木の宝箱。鉄の帯と錠前、角は擦り減っている", "target_engine": "godot", "asset_id": "treasure-chest"}},
+ {"tool": "stage_begin", "args": {"asset_id": "treasure-chest", "stage": "model"}},
+ {"tool": "pipeline_status", "args": {"asset_id": "treasure-chest"}}
+]

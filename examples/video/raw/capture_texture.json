@@ -1,0 +1,506 @@
+{
+ "phase": "texture",
+ "seconds": 111.4,
+ "frames": [
+  {
+   "scene": "c_paint",
+   "bake_id": "success"
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0000.png",
+   "yaw": -62.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0001.png",
+   "yaw": -60.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0002.png",
+   "yaw": -59.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0003.png",
+   "yaw": -57.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0004.png",
+   "yaw": -56.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0005.png",
+   "yaw": -54.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "iron_mask": {
+    "result": {
+     "effect": "629",
+     "id_map": "resource://project1/id DefaultMaterial?version=993d8045c606cc4266487dd55161fdf62b59a6d1",
+     "params": "ColorSelectionEffectParams(id_mask=ResourceID(context='project1', name='id DefaultMaterial', version='993d8045c606cc4266487dd55161fdf62b59a6d1'), output_value=1.0, hardness=1.0, tolerance=0.10000000149011612, background_color=<ColorSelectionBackgroundColor.Black: 1>, colors=[<substance_painter.color"
+    }
+   }
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0006.png",
+   "yaw": -53.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0007.png",
+   "yaw": -51.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0008.png",
+   "yaw": -50.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0009.png",
+   "yaw": -48.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "layer_on": "Base"
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0010.png",
+   "yaw": -47.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0011.png",
+   "yaw": -45.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0012.png",
+   "yaw": -44.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0013.png",
+   "yaw": -42.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "layer_on": "Fibers"
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0014.png",
+   "yaw": -41.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0015.png",
+   "yaw": -39.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0016.png",
+   "yaw": -38.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0017.png",
+   "yaw": -36.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "layer_on": "Sharpen"
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0018.png",
+   "yaw": -35.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0019.png",
+   "yaw": -33.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0020.png",
+   "yaw": -32.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0021.png",
+   "yaw": -30.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "layer_on": "Grunge Pass"
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0022.png",
+   "yaw": -29.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0023.png",
+   "yaw": -27.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0024.png",
+   "yaw": -26.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0025.png",
+   "yaw": -24.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "layer_on": "Wood Fibers 02"
+  },
+  {
+   "scene": "c_paint",
+   "layer_on": "Iron Forged Old"
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0026.png",
+   "yaw": -23.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0027.png",
+   "yaw": -21.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0028.png",
+   "yaw": -20.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0029.png",
+   "yaw": -18.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0030.png",
+   "yaw": -17.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0031.png",
+   "yaw": -15.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0032.png",
+   "yaw": -14.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0033.png",
+   "yaw": -12.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0034.png",
+   "yaw": -11.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0035.png",
+   "yaw": -9.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0036.png",
+   "yaw": -8.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0037.png",
+   "yaw": -6.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0038.png",
+   "yaw": -5.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0039.png",
+   "yaw": -3.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0040.png",
+   "yaw": -2.0,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  },
+  {
+   "scene": "c_paint",
+   "frame": "0041.png",
+   "yaw": -0.5,
+   "window": "ok",
+   "method": "win32.PrintWindow",
+   "cropped": [
+    1162,
+    654
+   ]
+  }
+ ]
+}

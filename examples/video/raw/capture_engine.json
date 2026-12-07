@@ -1,0 +1,486 @@
+{
+ "phase": "engine",
+ "seconds": 62.7,
+ "frames": [
+  {
+   "scene": "d_godot",
+   "frame": "0000.png",
+   "yaw": 35.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0001.png",
+   "yaw": 38.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0002.png",
+   "yaw": 42.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0003.png",
+   "yaw": 46.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0004.png",
+   "yaw": 50.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0005.png",
+   "yaw": 53.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0006.png",
+   "yaw": 57.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0007.png",
+   "yaw": 61.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0008.png",
+   "yaw": 65.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0009.png",
+   "yaw": 68.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0010.png",
+   "yaw": 72.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0011.png",
+   "yaw": 76.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0012.png",
+   "yaw": 80.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0013.png",
+   "yaw": 83.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0014.png",
+   "yaw": 87.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0015.png",
+   "yaw": 91.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0016.png",
+   "yaw": 95.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0017.png",
+   "yaw": 98.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0018.png",
+   "yaw": 102.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0019.png",
+   "yaw": 106.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0020.png",
+   "yaw": 110.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0021.png",
+   "yaw": 113.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0022.png",
+   "yaw": 117.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0023.png",
+   "yaw": 121.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0024.png",
+   "yaw": 125.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0025.png",
+   "yaw": 128.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0026.png",
+   "yaw": 132.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0027.png",
+   "yaw": 136.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0028.png",
+   "yaw": 140.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0029.png",
+   "yaw": 143.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0030.png",
+   "yaw": 147.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0031.png",
+   "yaw": 151.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0032.png",
+   "yaw": 155.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0033.png",
+   "yaw": 158.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0034.png",
+   "yaw": 162.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0035.png",
+   "yaw": 166.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0036.png",
+   "yaw": 170.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0037.png",
+   "yaw": 173.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0038.png",
+   "yaw": 177.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0039.png",
+   "yaw": 181.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0040.png",
+   "yaw": 185.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0041.png",
+   "yaw": 188.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0042.png",
+   "yaw": 192.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0043.png",
+   "yaw": 196.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0044.png",
+   "yaw": 200.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0045.png",
+   "yaw": 203.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0046.png",
+   "yaw": 207.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0047.png",
+   "yaw": 211.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0048.png",
+   "yaw": 215.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0049.png",
+   "yaw": 218.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0050.png",
+   "yaw": 222.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0051.png",
+   "yaw": 226.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0052.png",
+   "yaw": 230.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0053.png",
+   "yaw": 233.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0054.png",
+   "yaw": 237.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0055.png",
+   "yaw": 241.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0056.png",
+   "yaw": 245.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0057.png",
+   "yaw": 248.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0058.png",
+   "yaw": 252.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0059.png",
+   "yaw": 256.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0060.png",
+   "yaw": 260.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0061.png",
+   "yaw": 263.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0062.png",
+   "yaw": 267.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0063.png",
+   "yaw": 271.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0064.png",
+   "yaw": 275.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0065.png",
+   "yaw": 278.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0066.png",
+   "yaw": 282.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0067.png",
+   "yaw": 286.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0068.png",
+   "yaw": 290.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0069.png",
+   "yaw": 293.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0070.png",
+   "yaw": 297.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0071.png",
+   "yaw": 301.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0072.png",
+   "yaw": 305.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0073.png",
+   "yaw": 308.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0074.png",
+   "yaw": 312.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0075.png",
+   "yaw": 316.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0076.png",
+   "yaw": 320.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0077.png",
+   "yaw": 323.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0078.png",
+   "yaw": 327.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0079.png",
+   "yaw": 331.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0080.png",
+   "yaw": 335.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0081.png",
+   "yaw": 338.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0082.png",
+   "yaw": 342.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0083.png",
+   "yaw": 346.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0084.png",
+   "yaw": 350.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0085.png",
+   "yaw": 353.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0086.png",
+   "yaw": 357.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0087.png",
+   "yaw": 361.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0088.png",
+   "yaw": 365.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0089.png",
+   "yaw": 368.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0090.png",
+   "yaw": 372.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0091.png",
+   "yaw": 376.25
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0092.png",
+   "yaw": 380.0
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0093.png",
+   "yaw": 383.75
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0094.png",
+   "yaw": 387.5
+  },
+  {
+   "scene": "d_godot",
+   "frame": "0095.png",
+   "yaw": 391.25
+  }
+ ]
+}

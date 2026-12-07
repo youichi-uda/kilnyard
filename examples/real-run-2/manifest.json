@@ -1,0 +1,1643 @@
+{
+  "schema": "kilnyard.manifest/0.1",
+  "asset_id": "chest",
+  "brief": "古い木の宝箱。鉄の帯と錠前、角は擦り減っている",
+  "target_engine": "godot",
+  "created_at": "2026-12-07T08:54:32+00:00",
+  "updated_at": "2026-12-07T09:00:03+00:00",
+  "conventions": {
+    "units": "meter",
+    "up_axis": "Y",
+    "normal_map": "OpenGL",
+    "model_format": "glb",
+    "texture_names": [
+      "BaseColor",
+      "Normal",
+      "ORM",
+      "Emissive",
+      "Opacity"
+    ],
+    "orm_packing": {
+      "R": "AO",
+      "G": "Roughness",
+      "B": "Metallic"
+    }
+  },
+  "brief_file": {
+    "path": "00-brief/brief.md",
+    "sha256": "cd181dad3f4f14f3042521a9da4e9356cc0f3e93ea5dd5605676ce574e01be1d"
+  },
+  "stages": {
+    "model": {
+      "status": "approved",
+      "current_version": 2,
+      "versions": [
+        {
+          "version": 1,
+          "status": "revised",
+          "reason": "start",
+          "based_on": null,
+          "dir": "10-model/v1",
+          "started_at": "2026-12-07T08:54:32+00:00",
+          "finished_at": "2026-12-07T08:54:34+00:00",
+          "adapter": {
+            "name": "blender_pro",
+            "server": "blender_pro",
+            "app": "blender",
+            "server_info": {
+              "name": "Blender MCP Pro",
+              "version": "1.30.0",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "5.2.3 LTS",
+            "supported": "Blender MCP Pro 1.3.x, Blender 4.0+ (start the server with BLENDER_MCP_PRO_EAGER=1)"
+          },
+          "inputs": [],
+          "outputs": [
+            {
+              "role": "glb",
+              "path": "10-model/v1/chest.glb",
+              "sha256": "603c03a6cc313f473ea6d782893f5b708d830652750999f22798089e4f83a796",
+              "bytes": 18796,
+              "format": "glTF 2.0 binary",
+              "up_axis": "Y",
+              "units": "m"
+            },
+            {
+              "role": "fbx",
+              "path": "10-model/v1/chest.fbx",
+              "sha256": "ab58ab43c2747b323125a587d2c6f5dab48c293c40d30cfcd1027c8218a29f22",
+              "bytes": 17420,
+              "format": "FBX",
+              "purpose": "Painter input"
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "10-model/v1/start.blend",
+              "sha256": "254e19f570285fc0a74b0f6770e3677a97e2613a321feb930e265054af6235a4",
+              "bytes": 97336,
+              "app": "blender",
+              "at": "2026-12-07T08:54:33+00:00"
+            },
+            "result": {
+              "role": "result",
+              "path": "10-model/v1/result.blend",
+              "sha256": "0a22e8af825072f61d881c2639b2b125495bdf4550ae4ef04a9dd67196dad6e7",
+              "bytes": 101566,
+              "app": "blender",
+              "at": "2026-12-07T08:54:34+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "mesh.triangles",
+              "status": "pass",
+              "message": "276 triangles (budget 2000)",
+              "values": {
+                "triangles": 276,
+                "budget": 2000
+              }
+            },
+            {
+              "id": "mesh.objects",
+              "status": "pass",
+              "message": "1 mesh object",
+              "values": {
+                "objects": [
+                  "Chest"
+                ]
+              }
+            },
+            {
+              "id": "mesh.uv",
+              "status": "pass",
+              "message": "UV area 0.626 of 0-1 space",
+              "values": {
+                "uv_area": 0.6257,
+                "outside_ratio": 0.0,
+                "degenerate_ratio": 0.0
+              }
+            },
+            {
+              "id": "orient.scale",
+              "status": "pass",
+              "message": "bounding box 0.800 x 0.569 x 0.542 m (X x Y-up x Z), expected longest side 0.05-5.0 m",
+              "values": {
+                "size_m": [
+                  0.8,
+                  0.5691,
+                  0.542
+                ],
+                "min": [
+                  -0.4,
+                  -0.005,
+                  -0.262
+                ],
+                "max": [
+                  0.4,
+                  0.5641,
+                  0.28
+                ]
+              }
+            },
+            {
+              "id": "orient.up_axis",
+              "status": "pass",
+              "message": "lowest point y=-0.005 m",
+              "values": {
+                "rest_y": -0.005
+              }
+            },
+            {
+              "id": "orient.normals",
+              "status": "warn",
+              "message": "88% of faces point away from the centre; some faces point inward (fine for concave shapes, check the screenshot); 100% of faces agree with their vertex normals",
+              "values": {
+                "outward_ratio": 0.8841,
+                "normal_agreement": 1.0
+              }
+            },
+            {
+              "id": "app.export_info",
+              "status": "pass",
+              "message": "values reported by Blender",
+              "values": {
+                "object": "Chest",
+                "triangles": 276,
+                "uv_layers": [
+                  "UVMap"
+                ],
+                "dimensions": [
+                  0.800000011920929,
+                  0.5419999361038208,
+                  0.5690999627113342
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "unit_scale": 1.0,
+                "blender": "5.2.3 LTS"
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "viewport",
+              "path": "10-model/v1/viewport.png",
+              "sha256": "d222212696fc5a0a1e7e27f313687fd938c2bdc7a37cd719f5a15609d6ff72c8",
+              "bytes": 1431962
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:54:34+00:00",
+              "by": "human",
+              "kind": "revise",
+              "text": "蓋をもう少し丸く"
+            }
+          ],
+          "approval": null,
+          "error": null
+        },
+        {
+          "version": 2,
+          "status": "approved",
+          "reason": "revise",
+          "based_on": 1,
+          "dir": "10-model/v2",
+          "started_at": "2026-12-07T08:54:34+00:00",
+          "finished_at": "2026-12-07T08:54:35+00:00",
+          "adapter": {
+            "name": "blender_pro",
+            "server": "blender_pro",
+            "app": "blender",
+            "server_info": {
+              "name": "Blender MCP Pro",
+              "version": "1.30.0",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "5.2.3 LTS",
+            "supported": "Blender MCP Pro 1.3.x, Blender 4.0+ (start the server with BLENDER_MCP_PRO_EAGER=1)"
+          },
+          "inputs": [],
+          "outputs": [
+            {
+              "role": "glb",
+              "path": "10-model/v2/chest.glb",
+              "sha256": "7803563d5928704810b3c321e8787787f89716ccefd869ead12185e7293ae2ec",
+              "bytes": 23984,
+              "format": "glTF 2.0 binary",
+              "up_axis": "Y",
+              "units": "m"
+            },
+            {
+              "role": "fbx",
+              "path": "10-model/v2/chest.fbx",
+              "sha256": "39864638b05a28a59351d8138d3d7e42fc53110d5a25d4565f0b1899662ba056",
+              "bytes": 18908,
+              "format": "FBX",
+              "purpose": "Painter input"
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "10-model/v2/start.blend",
+              "sha256": "8344937d61d7f0b690a49bca4ae341e406377fe1696bb20087933a6a3f543ec6",
+              "bytes": 97712,
+              "app": "blender",
+              "at": "2026-12-07T08:54:35+00:00"
+            },
+            "result": {
+              "role": "result",
+              "path": "10-model/v2/result.blend",
+              "sha256": "4a6ea1f82ec964bb2e3c00534a6461e5d44fb0f38df8abcd3de3b5e2fdc87da5",
+              "bytes": 99290,
+              "app": "blender",
+              "at": "2026-12-07T08:54:35+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "mesh.triangles",
+              "status": "pass",
+              "message": "372 triangles (budget 2000)",
+              "values": {
+                "triangles": 372,
+                "budget": 2000
+              }
+            },
+            {
+              "id": "mesh.objects",
+              "status": "pass",
+              "message": "1 mesh object",
+              "values": {
+                "objects": [
+                  "Chest"
+                ]
+              }
+            },
+            {
+              "id": "mesh.uv",
+              "status": "pass",
+              "message": "UV area 0.619 of 0-1 space",
+              "values": {
+                "uv_area": 0.6192,
+                "outside_ratio": 0.0,
+                "degenerate_ratio": 0.0
+              }
+            },
+            {
+              "id": "orient.scale",
+              "status": "pass",
+              "message": "bounding box 0.800 x 0.687 x 0.542 m (X x Y-up x Z), expected longest side 0.05-5.0 m",
+              "values": {
+                "size_m": [
+                  0.8,
+                  0.687,
+                  0.542
+                ],
+                "min": [
+                  -0.4,
+                  -0.005,
+                  -0.262
+                ],
+                "max": [
+                  0.4,
+                  0.682,
+                  0.28
+                ]
+              }
+            },
+            {
+              "id": "orient.up_axis",
+              "status": "pass",
+              "message": "lowest point y=-0.005 m",
+              "values": {
+                "rest_y": -0.005
+              }
+            },
+            {
+              "id": "orient.normals",
+              "status": "warn",
+              "message": "89% of faces point away from the centre; some faces point inward (fine for concave shapes, check the screenshot); 100% of faces agree with their vertex normals",
+              "values": {
+                "outward_ratio": 0.8871,
+                "normal_agreement": 1.0
+              }
+            },
+            {
+              "id": "app.export_info",
+              "status": "pass",
+              "message": "values reported by Blender",
+              "values": {
+                "object": "Chest",
+                "triangles": 372,
+                "uv_layers": [
+                  "UVMap"
+                ],
+                "dimensions": [
+                  0.800000011920929,
+                  0.5419999361038208,
+                  0.6869999766349792
+                ],
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "unit_scale": 1.0,
+                "blender": "5.2.3 LTS"
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "viewport",
+              "path": "10-model/v2/viewport.png",
+              "sha256": "ed81b3d1e629a3eae1976c0712dd2bfebdcb363632a225a0bf456747d7db33b2",
+              "bytes": 1464322
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:54:34+00:00",
+              "by": "human",
+              "kind": "request",
+              "text": "蓋をもう少し丸く"
+            },
+            {
+              "at": "2026-12-07T08:54:35+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "restored result checkpoint of v1 (10-model/v1/result.blend)"
+            },
+            {
+              "at": "2026-12-07T08:54:44+00:00",
+              "by": "human (via AI client)",
+              "kind": "approve",
+              "text": "蓋の丸みOK（実機テスト: 元締め経由でユーザー承認済みの通し）"
+            }
+          ],
+          "approval": {
+            "at": "2026-12-07T08:54:44+00:00",
+            "by": "human (via AI client)",
+            "comment": "蓋の丸みOK（実機テスト: 元締め経由でユーザー承認済みの通し）"
+          },
+          "error": null
+        }
+      ]
+    },
+    "texture": {
+      "status": "approved",
+      "current_version": 2,
+      "versions": [
+        {
+          "version": 1,
+          "status": "revised",
+          "reason": "start",
+          "based_on": null,
+          "dir": "20-texture/v1",
+          "started_at": "2026-12-07T08:54:44+00:00",
+          "finished_at": "2026-12-07T08:55:09+00:00",
+          "adapter": {
+            "name": "painter_pro",
+            "server": "painter_pro",
+            "app": "painter",
+            "server_info": {
+              "name": "mcp-pro-for-painter",
+              "version": "1.3.2",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "12.2.0",
+            "supported": "MCP Pro for Painter 1.3.x (mode 'default' or 'full'), Painter 11.0+"
+          },
+          "inputs": [
+            {
+              "role": "fbx",
+              "path": "10-model/v2/chest.fbx",
+              "sha256": "39864638b05a28a59351d8138d3d7e42fc53110d5a25d4565f0b1899662ba056",
+              "bytes": 18908,
+              "from_stage": "model",
+              "from_version": 2
+            }
+          ],
+          "outputs": [
+            {
+              "role": "tex.BaseColor",
+              "path": "20-texture/v1/textures/chest_BaseColor.png",
+              "sha256": "91bd286203d6e8f43f597b4fb702e36ba24893a08ecc71bd8ef25e43ef10f82f",
+              "bytes": 4043844,
+              "map": "BaseColor",
+              "convention": null,
+              "packing": null
+            },
+            {
+              "role": "tex.Normal",
+              "path": "20-texture/v1/textures/chest_Normal.png",
+              "sha256": "1fce47308b4ec845e708e026de630233504ba1fb9a7763a605fc67d5dfb07149",
+              "bytes": 5693004,
+              "map": "Normal",
+              "convention": "OpenGL",
+              "packing": null
+            },
+            {
+              "role": "tex.ORM",
+              "path": "20-texture/v1/textures/chest_ORM.png",
+              "sha256": "61870fa4d98f4de9362dd4f956f23a5c50035872c8a766dce543be912edf4caf",
+              "bytes": 1041718,
+              "map": "ORM",
+              "convention": null,
+              "packing": {
+                "R": "AO",
+                "G": "Roughness",
+                "B": "Metallic"
+              }
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "20-texture/v1/start.spp",
+              "sha256": "fb3782305b706d8ac20df58cd0a6acde251f54c73e5ab6525bb13a032a7b4fae",
+              "bytes": 24530163,
+              "app": "painter",
+              "at": "2026-12-07T08:54:58+00:00"
+            },
+            "result": {
+              "role": "result",
+              "path": "20-texture/v1/result.spp",
+              "sha256": "e68bdf40366d27d29ba541fd7b6f21154c9dadf9a2aa3b11fc0afe7e2a99253b",
+              "bytes": 41281405,
+              "app": "painter",
+              "at": "2026-12-07T08:55:05+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "tex.present",
+              "status": "pass",
+              "message": "all required maps present ['BaseColor', 'Normal', 'ORM']",
+              "values": {
+                "present": [
+                  "BaseColor",
+                  "Normal",
+                  "ORM"
+                ],
+                "missing": []
+              }
+            },
+            {
+              "id": "tex.naming",
+              "status": "pass",
+              "message": "names follow chest_<Map>.png",
+              "values": {
+                "source_names": {
+                  "BaseColor": "DefaultMaterial_baseColor.png",
+                  "ORM": "DefaultMaterial_occlusionRoughnessMetallic.png",
+                  "Normal": "DefaultMaterial_normal.png"
+                }
+              }
+            },
+            {
+              "id": "tex.resolution",
+              "status": "pass",
+              "message": "2048x2048, power of two",
+              "values": {
+                "sizes": {
+                  "BaseColor": [
+                    2048,
+                    2048
+                  ],
+                  "Normal": [
+                    2048,
+                    2048
+                  ],
+                  "ORM": [
+                    2048,
+                    2048
+                  ]
+                },
+                "modes": {
+                  "BaseColor": "RGB",
+                  "Normal": "RGB",
+                  "ORM": "RGB"
+                }
+              }
+            },
+            {
+              "id": "tex.orm_channels",
+              "status": "pass",
+              "message": "mean AO 0.48, roughness 0.79, metallic 0.00",
+              "values": {
+                "mean_ao": 0.478,
+                "mean_roughness": 0.792,
+                "mean_metallic": 0.0
+              }
+            },
+            {
+              "id": "tex.normal_map",
+              "status": "pass",
+              "message": "mean blue 0.98",
+              "values": {
+                "convention": "OpenGL",
+                "mean_blue": 0.983
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "painter_preview",
+              "path": "20-texture/v1/painter_preview.png",
+              "sha256": "5e9c67dd4ebe7218f7b5cefd4ef17f8e098edfeb041e9e9a4badf3bcfc92e76f",
+              "bytes": 552239
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:54:58+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "project created and baked at 2048px"
+            },
+            {
+              "at": "2026-12-07T08:55:07+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "Painter preset: glTF PBR Metal Roughness"
+            },
+            {
+              "at": "2026-12-07T08:55:09+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "Painter preview was upscaled from [1170, 658]"
+            },
+            {
+              "at": "2026-12-07T08:58:38+00:00",
+              "by": "human",
+              "kind": "revise",
+              "text": "もう少し明るい木目に（v1 のプレビューは Painter が最小化されていて撮れなかったので撮り直しも兼ねる）"
+            }
+          ],
+          "approval": null,
+          "error": null
+        },
+        {
+          "version": 2,
+          "status": "approved",
+          "reason": "revise",
+          "based_on": 1,
+          "dir": "20-texture/v2",
+          "started_at": "2026-12-07T08:58:38+00:00",
+          "finished_at": "2026-12-07T08:58:44+00:00",
+          "adapter": {
+            "name": "painter_pro",
+            "server": "painter_pro",
+            "app": "painter",
+            "server_info": {
+              "name": "mcp-pro-for-painter",
+              "version": "1.3.2",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "12.2.0",
+            "supported": "MCP Pro for Painter 1.3.x (mode 'default' or 'full'), Painter 11.0+"
+          },
+          "inputs": [
+            {
+              "role": "fbx",
+              "path": "10-model/v2/chest.fbx",
+              "sha256": "39864638b05a28a59351d8138d3d7e42fc53110d5a25d4565f0b1899662ba056",
+              "bytes": 18908,
+              "from_stage": "model",
+              "from_version": 2
+            }
+          ],
+          "outputs": [
+            {
+              "role": "tex.BaseColor",
+              "path": "20-texture/v2/textures/chest_BaseColor.png",
+              "sha256": "1f407a92cc2a2bb37d50e6276f0494ab211f85a869e47028837c94dfd1fee94c",
+              "bytes": 3966474,
+              "map": "BaseColor",
+              "convention": null,
+              "packing": null
+            },
+            {
+              "role": "tex.Normal",
+              "path": "20-texture/v2/textures/chest_Normal.png",
+              "sha256": "19d01c6f27fcd2bdf9cb0fbb264da7057b0e8caf3fc4e4909b4c06a5316a729c",
+              "bytes": 5847477,
+              "map": "Normal",
+              "convention": "OpenGL",
+              "packing": null
+            },
+            {
+              "role": "tex.ORM",
+              "path": "20-texture/v2/textures/chest_ORM.png",
+              "sha256": "e6fdcb2e2ecc0215e06115fd429809d1aafa83ed6d5ec32866c0db105844ab7c",
+              "bytes": 1040051,
+              "map": "ORM",
+              "convention": null,
+              "packing": {
+                "R": "AO",
+                "G": "Roughness",
+                "B": "Metallic"
+              }
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "20-texture/v2/start.spp",
+              "sha256": "e68bdf40366d27d29ba541fd7b6f21154c9dadf9a2aa3b11fc0afe7e2a99253b",
+              "bytes": 41281405,
+              "app": "painter",
+              "at": "2026-12-07T08:58:40+00:00"
+            },
+            "result": {
+              "role": "result",
+              "path": "20-texture/v2/result.spp",
+              "sha256": "019cbd509b0e9d36d2896f688af3ce1c9d6a33548ed316a6ce32b6484c817cd9",
+              "bytes": 42824611,
+              "app": "painter",
+              "at": "2026-12-07T08:58:41+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "tex.present",
+              "status": "pass",
+              "message": "all required maps present ['BaseColor', 'Normal', 'ORM']",
+              "values": {
+                "present": [
+                  "BaseColor",
+                  "Normal",
+                  "ORM"
+                ],
+                "missing": []
+              }
+            },
+            {
+              "id": "tex.naming",
+              "status": "pass",
+              "message": "names follow chest_<Map>.png",
+              "values": {
+                "source_names": {
+                  "BaseColor": "DefaultMaterial_baseColor.png",
+                  "ORM": "DefaultMaterial_occlusionRoughnessMetallic.png",
+                  "Normal": "DefaultMaterial_normal.png"
+                }
+              }
+            },
+            {
+              "id": "tex.resolution",
+              "status": "pass",
+              "message": "2048x2048, power of two",
+              "values": {
+                "sizes": {
+                  "BaseColor": [
+                    2048,
+                    2048
+                  ],
+                  "Normal": [
+                    2048,
+                    2048
+                  ],
+                  "ORM": [
+                    2048,
+                    2048
+                  ]
+                },
+                "modes": {
+                  "BaseColor": "RGB",
+                  "Normal": "RGB",
+                  "ORM": "RGB"
+                }
+              }
+            },
+            {
+              "id": "tex.orm_channels",
+              "status": "pass",
+              "message": "mean AO 0.48, roughness 0.91, metallic 0.00",
+              "values": {
+                "mean_ao": 0.478,
+                "mean_roughness": 0.906,
+                "mean_metallic": 0.0
+              }
+            },
+            {
+              "id": "tex.normal_map",
+              "status": "pass",
+              "message": "mean blue 0.98",
+              "values": {
+                "convention": "OpenGL",
+                "mean_blue": 0.983
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "painter_preview",
+              "path": "20-texture/v2/painter_preview.png",
+              "sha256": "db83f73fb066a283060bc0796904ba50ec6ccdc73a064f30edb4228fdcd252b7",
+              "bytes": 211317
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:58:38+00:00",
+              "by": "human",
+              "kind": "request",
+              "text": "もう少し明るい木目に（v1 のプレビューは Painter が最小化されていて撮れなかったので撮り直しも兼ねる）"
+            },
+            {
+              "at": "2026-12-07T08:58:40+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "restored result checkpoint of v1 (20-texture/v1/result.spp)"
+            },
+            {
+              "at": "2026-12-07T08:58:42+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "Painter preset: glTF PBR Metal Roughness"
+            },
+            {
+              "at": "2026-12-07T08:58:44+00:00",
+              "by": "hub",
+              "kind": "note",
+              "text": "Painter preview was upscaled from [1162, 654]"
+            },
+            {
+              "at": "2026-12-07T08:59:26+00:00",
+              "by": "human (via AI client)",
+              "kind": "approve",
+              "text": "明るい木目OK（実機テスト 2 回目）"
+            }
+          ],
+          "approval": {
+            "at": "2026-12-07T08:59:26+00:00",
+            "by": "human (via AI client)",
+            "comment": "明るい木目OK（実機テスト 2 回目）"
+          },
+          "error": null
+        }
+      ]
+    },
+    "engine": {
+      "status": "approved",
+      "current_version": 1,
+      "versions": [
+        {
+          "version": 1,
+          "status": "approved",
+          "reason": "start",
+          "based_on": null,
+          "dir": "40-engine/v1",
+          "started_at": "2026-12-07T08:59:26+00:00",
+          "finished_at": "2026-12-07T08:59:31+00:00",
+          "adapter": {
+            "name": "godot_pro",
+            "server": "godot_pro",
+            "app": "godot",
+            "server_info": {
+              "name": "godot-mcp-pro",
+              "version": "1.18.1",
+              "protocol": "2025-11-25"
+            },
+            "app_version": "4.5.1-stable (official)",
+            "supported": "Godot MCP Pro 1.18.x, Godot 4.4-4.7"
+          },
+          "inputs": [
+            {
+              "role": "glb",
+              "path": "10-model/v2/chest.glb",
+              "sha256": "7803563d5928704810b3c321e8787787f89716ccefd869ead12185e7293ae2ec",
+              "bytes": 23984,
+              "from_stage": "model",
+              "from_version": 2
+            },
+            {
+              "role": "tex.BaseColor",
+              "path": "20-texture/v2/textures/chest_BaseColor.png",
+              "sha256": "1f407a92cc2a2bb37d50e6276f0494ab211f85a869e47028837c94dfd1fee94c",
+              "bytes": 3966474,
+              "from_stage": "texture",
+              "from_version": 2
+            },
+            {
+              "role": "tex.Normal",
+              "path": "20-texture/v2/textures/chest_Normal.png",
+              "sha256": "19d01c6f27fcd2bdf9cb0fbb264da7057b0e8caf3fc4e4909b4c06a5316a729c",
+              "bytes": 5847477,
+              "from_stage": "texture",
+              "from_version": 2
+            },
+            {
+              "role": "tex.ORM",
+              "path": "20-texture/v2/textures/chest_ORM.png",
+              "sha256": "e6fdcb2e2ecc0215e06115fd429809d1aafa83ed6d5ec32866c0db105844ab7c",
+              "bytes": 1040051,
+              "from_stage": "texture",
+              "from_version": 2
+            }
+          ],
+          "outputs": [
+            {
+              "role": "material",
+              "path": "40-engine/v1/chest_mat.tres",
+              "sha256": "525d9995eb19e473876b04680c97a02d201c3145003e0709095be08fc31666c9",
+              "bytes": 713,
+              "res_path": "res://kilnyard/chest/chest_mat.tres"
+            }
+          ],
+          "checkpoints": {
+            "start": {
+              "role": "start",
+              "path": "40-engine/v1/start_backup.zip",
+              "sha256": "9437ece88416a48f4eb85ae6747272886fc9f85f34ad442006bc9f1d2b8cf563",
+              "bytes": 10794449,
+              "app": "godot",
+              "at": "2026-12-07T08:59:27+00:00"
+            }
+          },
+          "checks": [
+            {
+              "id": "engine.import",
+              "status": "pass",
+              "message": "imported 4 files",
+              "values": {
+                "imported": [
+                  "chest.glb",
+                  "chest_BaseColor.png",
+                  "chest_Normal.png",
+                  "chest_ORM.png"
+                ],
+                "method": "wait_for_import",
+                "waited_ms": 2216
+              }
+            },
+            {
+              "id": "engine.material",
+              "status": "pass",
+              "message": "StandardMaterial3D: albedo, normal (OpenGL), ORM R=AO G=Rough B=Metal",
+              "values": {
+                "material": "res://kilnyard/chest/chest_mat.tres",
+                "method": "set_material_3d"
+              }
+            },
+            {
+              "id": "engine.scene",
+              "status": "pass",
+              "message": "preview scene res://kilnyard/chest/chest_preview.tscn",
+              "values": {
+                "scene_res": "res://kilnyard/chest/chest_preview.tscn",
+                "node": "chest",
+                "reused_open_scene": false,
+                "material_method": "set_material_3d"
+              }
+            }
+          ],
+          "images": [
+            {
+              "role": "godot_editor",
+              "path": "40-engine/v1/godot_editor.png",
+              "sha256": "e649dcbc790ba59dbc1b9f66c7d4d2a9e8e39e59fd27da2490b4fbb789985e84",
+              "bytes": 1162025
+            }
+          ],
+          "notes": [
+            {
+              "at": "2026-12-07T08:59:43+00:00",
+              "by": "human (via AI client)",
+              "kind": "approve",
+              "text": "Godot で表示OK（実機テスト 2 回目）"
+            }
+          ],
+          "approval": {
+            "at": "2026-12-07T08:59:43+00:00",
+            "by": "human (via AI client)",
+            "comment": "Godot で表示OK（実機テスト 2 回目）"
+          },
+          "error": null,
+          "engine": {
+            "project_dir": "<run>\\godot_chest",
+            "glb_res": "res://kilnyard/chest/chest.glb",
+            "material_res": "res://kilnyard/chest/chest_mat.tres",
+            "maps_res": {
+              "BaseColor": "res://kilnyard/chest/chest_BaseColor.png",
+              "Normal": "res://kilnyard/chest/chest_Normal.png",
+              "ORM": "res://kilnyard/chest/chest_ORM.png"
+            },
+            "scene_res": "res://kilnyard/chest/chest_preview.tscn",
+            "imported": {
+              "imported": [
+                "chest.glb",
+                "chest_BaseColor.png",
+                "chest_Normal.png",
+                "chest_ORM.png"
+              ],
+              "method": "wait_for_import",
+              "waited_ms": 2216
+            }
+          }
+        }
+      ]
+    }
+  },
+  "review_sheet": {
+    "path": "30-review/sheet.png",
+    "sha256": "01517f13ac8b26f4c1046f30e08e93b0e79168a277d5dca80d6fefeeb7c0ecd8",
+    "at": "2026-12-07T09:00:03+00:00"
+  },
+  "log": [
+    {
+      "at": "2026-12-07T08:54:33+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\n__result__ = {'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "app version"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 30
+    },
+    {
+      "at": "2026-12-07T08:54:33+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<run>/work2/chest/10-model/v1/start.blend', copy=True)\n__result__ = {'saved': '<run>/work2/chest/10-model/v1/start.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:54:33+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy, math\nfor n in (\"Cube\", \"Chest\"):\n    o = bpy.data.objects.get(n)\n    if o is not None:\n        bpy.data.objects.remove(o, do_unlink=True)\nif bpy.context.object and bpy.context.object.mode != 'OBJECT':\n    bpy.ops.object.mode_set(mode='OBJECT')\nW, D, H, R = 0.8, 0.5, 0.42, 0.25\nparts = []\ndef add(o):\n    parts.append(o)\n    return o\nbpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, H / 2))\nbody = add(bpy.context.object)\nbody.scale = (W, D, H)\nbpy.ops.object.transform_apply(scale=True)\nbev = body.modifiers.new(\"worn\", 'BEVEL')\nbev.width = 0.02\nbev.segments = 2\nbpy.ops.object.modifier_apply(modifier=\"worn\")\nbpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=R, depth=W, location=(0, 0, H), rotation=(0, math.radians(90), 0))\nlid = add(bpy.context.object)\nlid.scale = (0.55, 1.0, 1.0)\nbpy.ops.object.transform_apply(rotation=True, scale=True)\nme = lid.data\nfor v in me.vertices:\n    if v.co.z < 0:\n        v.co.z = 0\nfor x in (-0.27, 0.27):\n    bpy.ops.mesh.primitive_cube_add(size=1, location=(x, 0, H / 2))\n    b = add(bpy.context.object)\n    b.scale = (0.05, D + 0.02, H + 0.01)\n    bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=R + 0.012, depth=0.05, location=(x, 0, H), rotation=(0, math.radians(90), 0))\n    bb = add(bpy.context.object)\n    bb.scale = (0.55, 1.0, 1.0)\nbpy.ops.mesh.primitive_cube_add(size=1, location=(0, -D / 2 - 0.015, H - 0.03))\nlock = add(bpy.context.object)\nlock.scale = (0.09, 0.03, 0.11)\nbpy.ops.object.select_all(action='DESELECT')\nfor o in parts:\n    o.select_set(True)\n    bpy.context.view_layer.objects.active = o\nbpy.ops.object.transform_apply(location=False, rotation=True, scale=True)\nbpy.context.view_layer.objects.active = body\nbpy.ops.object.join()\nchest = bpy.context.object\nchest.name = \"Chest\"\nchest.data.name = \"Chest\"\nbpy.ops.object.mode_set(mode='EDIT')\nbpy.ops.mesh.select_all(action='SELECT')\nbpy.ops.mesh.normals_make_consistent(inside=False)\nbpy.ops.uv.smart_project(angle_limit=math.radians(66), island_margin=0.02)\nbpy.ops.object.mode_set(mode='OBJECT')\nbpy.ops.object.shade_flat()\ntris = sum(len(p.vertices) - 2 for p in chest.data.polygons)\n__result__ = {\"object\": chest.name, \"triangles\": tris, \"dims\": list(chest.dimensions), \"uv\": [u.name for u in chest.data.uv_layers]}\n"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 30
+    },
+    {
+      "at": "2026-12-07T08:54:33+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "import subprocess"
+      },
+      "ok": false,
+      "blocked": true,
+      "duration_ms": 0,
+      "error": "blocked by the hub's script rules (static check, not a guarantee): import subprocess. Use the dedicated tools, or ask the human to change [guard] in hub.toml."
+    },
+    {
+      "at": "2026-12-07T08:54:34+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nname = 'Chest'\nobj = bpy.data.objects.get(name)\nif obj is None:\n    meshes = [o.name for o in bpy.data.objects if o.type == 'MESH']\n    raise RuntimeError('object %r not found; mesh objects: %r' % (name, meshes))\nif obj.type != 'MESH':\n    raise RuntimeError('object %r is %s, not MESH' % (name, obj.type))\nif bpy.context.object and bpy.context.object.mode != 'OBJECT':\n    bpy.ops.object.mode_set(mode='OBJECT')\nbpy.ops.object.select_all(action='DESELECT')\nobj.select_set(True)\nbpy.context.view_layer.objects.active = obj\nbpy.ops.export_scene.gltf(filepath='<run>/work2/chest/10-model/v1/chest.glb', use_selection=True, export_format='GLB',\n                          export_yup=True, export_apply=True)\nbpy.ops.export_scene.fbx(filepath='<run>/work2/chest/10-model/v1/chest.fbx', use_selection=True, apply_unit_scale=True,\n                         apply_scale_options='FBX_SCALE_ALL', axis_forward='-Z', axis_up='Y',\n                         mesh_smooth_type='FACE', use_mesh_modifiers=True)\nme = obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh()\ntris = sum(len(p.vertices) - 2 for p in me.polygons)\n__result__ = {'object': obj.name, 'triangles': tris, 'uv_layers': [u.name for u in me.uv_layers],\n          'dimensions': list(obj.dimensions), 'scale': list(obj.scale),\n          'unit_scale': bpy.context.scene.unit_settings.scale_length,\n          'blender': bpy.app.version_string}\nobj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh_clear()\n",
+        "_hub_purpose": "export glb+fbx"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 187
+    },
+    {
+      "at": "2026-12-07T08:54:34+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy, math, mathutils\nobj = bpy.data.objects.get('Chest')\nif obj is None:\n    raise RuntimeError('object %r not found' % 'Chest')\nfor o in bpy.context.view_layer.objects:\n    o.select_set(o == obj)\nbpy.context.view_layer.objects.active = obj\nframed = 0\nfor win in bpy.context.window_manager.windows:\n    for area in win.screen.areas:\n        if area.type != 'VIEW_3D':\n            continue\n        space = area.spaces.active\n        r3d = space.region_3d\n        if r3d.view_perspective == 'CAMERA':\n            r3d.view_perspective = 'PERSP'\n        r3d.view_rotation = mathutils.Euler((math.radians(62), 0, math.radians(-35)), 'XYZ').to_quaternion()\n        space.shading.type = 'SOLID'\n        region = next(r for r in area.regions if r.type == 'WINDOW')\n        with bpy.context.temp_override(window=win, area=area, region=region):\n            bpy.ops.view3d.view_selected(use_all_regions=False)\n        r3d.view_distance *= 1.2  # 0.9 cut the bottom off on the real run\n        framed += 1\n__result__ = {'framed_views': framed}\n",
+        "_hub_purpose": "frame object"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 30
+    },
+    {
+      "at": "2026-12-07T08:54:34+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "get_viewport_screenshot",
+      "arguments": {
+        "filepath": "<run>\\work2\\chest\\10-model\\v1\\viewport.png",
+        "_hub_purpose": "screenshot"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 328
+    },
+    {
+      "at": "2026-12-07T08:54:34+00:00",
+      "stage": "model",
+      "version": 1,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<run>/work2/chest/10-model/v1/result.blend', copy=True)\n__result__ = {'saved': '<run>/work2/chest/10-model/v1/result.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:54:34+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.open_mainfile(filepath='<run>/work2/chest/10-model/v1/result.blend', load_ui=False)\n__result__ = {'opened': '<run>/work2/chest/10-model/v1/result.blend'}\n",
+        "_hub_purpose": "restore checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:54:35+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<run>/work2/chest/10-model/v2/start.blend', copy=True)\n__result__ = {'saved': '<run>/work2/chest/10-model/v2/start.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 141
+    },
+    {
+      "at": "2026-12-07T08:54:35+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy, math\nfor n in (\"Cube\", \"Chest\"):\n    o = bpy.data.objects.get(n)\n    if o is not None:\n        bpy.data.objects.remove(o, do_unlink=True)\nif bpy.context.object and bpy.context.object.mode != 'OBJECT':\n    bpy.ops.object.mode_set(mode='OBJECT')\nW, D, H, R = 0.8, 0.5, 0.42, 0.25\nparts = []\ndef add(o):\n    parts.append(o)\n    return o\nbpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, H / 2))\nbody = add(bpy.context.object)\nbody.scale = (W, D, H)\nbpy.ops.object.transform_apply(scale=True)\nbev = body.modifiers.new(\"worn\", 'BEVEL')\nbev.width = 0.02\nbev.segments = 2\nbpy.ops.object.modifier_apply(modifier=\"worn\")\nbpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=R, depth=W, location=(0, 0, H), rotation=(0, math.radians(90), 0))\nlid = add(bpy.context.object)\nlid.scale = (1.0, 1.0, 1.0)\nbpy.ops.object.transform_apply(rotation=True, scale=True)\nme = lid.data\nfor v in me.vertices:\n    if v.co.z < 0:\n        v.co.z = 0\nfor x in (-0.27, 0.27):\n    bpy.ops.mesh.primitive_cube_add(size=1, location=(x, 0, H / 2))\n    b = add(bpy.context.object)\n    b.scale = (0.05, D + 0.02, H + 0.01)\n    bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=R + 0.012, depth=0.05, location=(x, 0, H), rotation=(0, math.radians(90), 0))\n    bb = add(bpy.context.object)\n    bb.scale = (1.0, 1.0, 1.0)\nbpy.ops.mesh.primitive_cube_add(size=1, location=(0, -D / 2 - 0.015, H - 0.03))\nlock = add(bpy.context.object)\nlock.scale = (0.09, 0.03, 0.11)\nbpy.ops.object.select_all(action='DESELECT')\nfor o in parts:\n    o.select_set(True)\n    bpy.context.view_layer.objects.active = o\nbpy.ops.object.transform_apply(location=False, rotation=True, scale=True)\nbpy.context.view_layer.objects.active = body\nbpy.ops.object.join()\nchest = bpy.context.object\nchest.name = \"Chest\"\nchest.data.name = \"Chest\"\nbpy.ops.object.mode_set(mode='EDIT')\nbpy.ops.mesh.select_all(action='SELECT')\nbpy.ops.mesh.normals_make_consistent(inside=False)\nbpy.ops.uv.smart_project(angle_limit=math.radians(66), island_margin=0.02)\nbpy.ops.object.mode_set(mode='OBJECT')\nbpy.ops.object.shade_flat()\ntris = sum(len(p.vertices) - 2 for p in chest.data.polygons)\n__result__ = {\"object\": chest.name, \"triangles\": tris, \"dims\": list(chest.dimensions), \"uv\": [u.name for u in chest.data.uv_layers]}\n"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 62
+    },
+    {
+      "at": "2026-12-07T08:54:35+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nname = 'Chest'\nobj = bpy.data.objects.get(name)\nif obj is None:\n    meshes = [o.name for o in bpy.data.objects if o.type == 'MESH']\n    raise RuntimeError('object %r not found; mesh objects: %r' % (name, meshes))\nif obj.type != 'MESH':\n    raise RuntimeError('object %r is %s, not MESH' % (name, obj.type))\nif bpy.context.object and bpy.context.object.mode != 'OBJECT':\n    bpy.ops.object.mode_set(mode='OBJECT')\nbpy.ops.object.select_all(action='DESELECT')\nobj.select_set(True)\nbpy.context.view_layer.objects.active = obj\nbpy.ops.export_scene.gltf(filepath='<run>/work2/chest/10-model/v2/chest.glb', use_selection=True, export_format='GLB',\n                          export_yup=True, export_apply=True)\nbpy.ops.export_scene.fbx(filepath='<run>/work2/chest/10-model/v2/chest.fbx', use_selection=True, apply_unit_scale=True,\n                         apply_scale_options='FBX_SCALE_ALL', axis_forward='-Z', axis_up='Y',\n                         mesh_smooth_type='FACE', use_mesh_modifiers=True)\nme = obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh()\ntris = sum(len(p.vertices) - 2 for p in me.polygons)\n__result__ = {'object': obj.name, 'triangles': tris, 'uv_layers': [u.name for u in me.uv_layers],\n          'dimensions': list(obj.dimensions), 'scale': list(obj.scale),\n          'unit_scale': bpy.context.scene.unit_settings.scale_length,\n          'blender': bpy.app.version_string}\nobj.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh_clear()\n",
+        "_hub_purpose": "export glb+fbx"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 78
+    },
+    {
+      "at": "2026-12-07T08:54:35+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy, math, mathutils\nobj = bpy.data.objects.get('Chest')\nif obj is None:\n    raise RuntimeError('object %r not found' % 'Chest')\nfor o in bpy.context.view_layer.objects:\n    o.select_set(o == obj)\nbpy.context.view_layer.objects.active = obj\nframed = 0\nfor win in bpy.context.window_manager.windows:\n    for area in win.screen.areas:\n        if area.type != 'VIEW_3D':\n            continue\n        space = area.spaces.active\n        r3d = space.region_3d\n        if r3d.view_perspective == 'CAMERA':\n            r3d.view_perspective = 'PERSP'\n        r3d.view_rotation = mathutils.Euler((math.radians(62), 0, math.radians(-35)), 'XYZ').to_quaternion()\n        space.shading.type = 'SOLID'\n        region = next(r for r in area.regions if r.type == 'WINDOW')\n        with bpy.context.temp_override(window=win, area=area, region=region):\n            bpy.ops.view3d.view_selected(use_all_regions=False)\n        r3d.view_distance *= 1.2  # 0.9 cut the bottom off on the real run\n        framed += 1\n__result__ = {'framed_views': framed}\n",
+        "_hub_purpose": "frame object"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 62
+    },
+    {
+      "at": "2026-12-07T08:54:35+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "get_viewport_screenshot",
+      "arguments": {
+        "filepath": "<run>\\work2\\chest\\10-model\\v2\\viewport.png",
+        "_hub_purpose": "screenshot"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 218
+    },
+    {
+      "at": "2026-12-07T08:54:35+00:00",
+      "stage": "model",
+      "version": 2,
+      "app": "blender",
+      "tool": "execute_python",
+      "arguments": {
+        "code": "\nimport bpy\nbpy.ops.wm.save_as_mainfile(filepath='<run>/work2/chest/10-model/v2/result.blend', copy=True)\n__result__ = {'saved': '<run>/work2/chest/10-model/v2/result.blend', 'blender': bpy.app.version_string}\n",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 171
+    },
+    {
+      "at": "2026-12-07T08:54:45+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "get_painter_version",
+      "arguments": {
+        "_hub_purpose": "app version"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 32
+    },
+    {
+      "at": "2026-12-07T08:54:45+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "close_project",
+      "arguments": {
+        "_hub_purpose": "close project"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:54:46+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "create_project",
+      "arguments": {
+        "mesh_path": "<run>\\work2\\chest\\10-model\\v2\\chest.fbx",
+        "default_resolution": 2048,
+        "normal_map_format": "OpenGL",
+        "wait_until_ready": true,
+        "timeout_seconds": 180,
+        "_hub_purpose": "create project from approved model"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 1671
+    },
+    {
+      "at": "2026-12-07T08:54:47+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "bake_mesh_maps_async",
+      "arguments": {
+        "output_size": 2048,
+        "_hub_purpose": "bake mesh maps"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 360
+    },
+    {
+      "at": "2026-12-07T08:54:57+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "wait_for_bake_complete",
+      "arguments": {
+        "timeout_seconds": 900,
+        "_hub_purpose": "wait for bake"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 10610
+    },
+    {
+      "at": "2026-12-07T08:54:58+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "save_project_as",
+      "arguments": {
+        "project_path": "<run>\\work2\\chest\\20-texture\\v1\\start.spp",
+        "_hub_purpose": "checkpoint (start)"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 500
+    },
+    {
+      "at": "2026-12-07T08:54:58+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "list_texture_sets",
+      "arguments": {},
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 16
+    },
+    {
+      "at": "2026-12-07T08:54:58+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "search_resources",
+      "arguments": {
+        "query": "wood"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 30
+    },
+    {
+      "at": "2026-12-07T08:55:05+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "apply_smart_material",
+      "arguments": {
+        "material_name": "Wood Chest Stylized"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 312
+    },
+    {
+      "at": "2026-12-07T08:55:05+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "list_layers",
+      "arguments": {},
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 16
+    },
+    {
+      "at": "2026-12-07T08:55:05+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "save_project_copy",
+      "arguments": {
+        "file_path": "<run>\\work2\\chest\\20-texture\\v1\\result.spp",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:55:07+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "export_for_godot",
+      "arguments": {
+        "output_path": "<run>\\work2\\chest\\20-texture\\v1\\painter_export",
+        "version": 4,
+        "format": "png",
+        "bit_depth": "8",
+        "textures_only": true,
+        "normal_format": "opengl",
+        "_hub_purpose": "export textures (textures_only)"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 1547
+    },
+    {
+      "at": "2026-12-07T08:55:09+00:00",
+      "stage": "texture",
+      "version": 1,
+      "app": "painter",
+      "tool": "take_viewport_screenshot",
+      "arguments": {
+        "output_path": "<run>\\work2\\chest\\20-texture\\v1\\painter_preview.png",
+        "width": 1280,
+        "height": 720,
+        "fit": "crop",
+        "frame_mesh": true,
+        "hide_panels": true,
+        "hide_2d_view": true,
+        "_hub_purpose": "preview image"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 1766
+    },
+    {
+      "at": "2026-12-07T08:58:39+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "close_project",
+      "arguments": {
+        "_hub_purpose": "close project"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 108
+    },
+    {
+      "at": "2026-12-07T08:58:40+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "open_project",
+      "arguments": {
+        "project_path": "<run>\\work2\\chest\\20-texture\\v1\\result.spp",
+        "_hub_purpose": "restore checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 530
+    },
+    {
+      "at": "2026-12-07T08:58:40+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "wait_for_project_loaded",
+      "arguments": {
+        "timeout_seconds": 120,
+        "_hub_purpose": "wait for project"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:58:40+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "save_project_as",
+      "arguments": {
+        "project_path": "<run>\\work2\\chest\\20-texture\\v2\\start.spp",
+        "_hub_purpose": "checkpoint (start)"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 46
+    },
+    {
+      "at": "2026-12-07T08:58:40+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "list_layers",
+      "arguments": {},
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 15
+    },
+    {
+      "at": "2026-12-07T08:58:40+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "apply_smart_material",
+      "arguments": {
+        "material_name": "Wood Beech Veined"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 187
+    },
+    {
+      "at": "2026-12-07T08:58:41+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "save_project_copy",
+      "arguments": {
+        "file_path": "<run>\\work2\\chest\\20-texture\\v2\\result.spp",
+        "_hub_purpose": "checkpoint"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 344
+    },
+    {
+      "at": "2026-12-07T08:58:42+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "export_for_godot",
+      "arguments": {
+        "output_path": "<run>\\work2\\chest\\20-texture\\v2\\painter_export",
+        "version": 4,
+        "format": "png",
+        "bit_depth": "8",
+        "textures_only": true,
+        "normal_format": "opengl",
+        "_hub_purpose": "export textures (textures_only)"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 1421
+    },
+    {
+      "at": "2026-12-07T08:58:44+00:00",
+      "stage": "texture",
+      "version": 2,
+      "app": "painter",
+      "tool": "take_viewport_screenshot",
+      "arguments": {
+        "output_path": "<run>\\work2\\chest\\20-texture\\v2\\painter_preview.png",
+        "width": 1280,
+        "height": 720,
+        "fit": "crop",
+        "frame_mesh": true,
+        "hide_panels": true,
+        "hide_2d_view": true,
+        "_hub_purpose": "preview image"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 1828
+    },
+    {
+      "at": "2026-12-07T08:59:27+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "get_project_info",
+      "arguments": {
+        "_hub_purpose": "app version"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 469
+    },
+    {
+      "at": "2026-12-07T08:59:27+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "wait_for_editor",
+      "arguments": {
+        "timeout_sec": 60.0,
+        "_hub_purpose": "wait for editor"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 0
+    },
+    {
+      "at": "2026-12-07T08:59:29+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "wait_for_import",
+      "arguments": {
+        "paths": [
+          "res://kilnyard/chest/chest.glb",
+          "res://kilnyard/chest/chest_BaseColor.png",
+          "res://kilnyard/chest/chest_Normal.png",
+          "res://kilnyard/chest/chest_ORM.png"
+        ],
+        "timeout_sec": 180.0,
+        "_hub_purpose": "wait for import"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 2233
+    },
+    {
+      "at": "2026-12-07T08:59:29+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "create_scene",
+      "arguments": {
+        "path": "res://kilnyard/chest/chest_preview.tscn",
+        "root_type": "Node3D",
+        "root_name": "ChestPreview",
+        "force": true,
+        "_hub_purpose": "preview scene"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:59:29+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "open_scene",
+      "arguments": {
+        "path": "res://kilnyard/chest/chest_preview.tscn",
+        "_hub_purpose": "open preview scene"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 15
+    },
+    {
+      "at": "2026-12-07T08:59:30+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "add_mesh_instance",
+      "arguments": {
+        "mesh_file": "res://kilnyard/chest/chest.glb",
+        "name": "chest",
+        "_hub_purpose": "place model"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 62
+    },
+    {
+      "at": "2026-12-07T08:59:30+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "set_material_3d",
+      "arguments": {
+        "node_path": "chest",
+        "orm_texture": "res://kilnyard/chest/chest_ORM.png",
+        "target": "override",
+        "save_path": "res://kilnyard/chest/chest_mat.tres",
+        "albedo_texture": "res://kilnyard/chest/chest_BaseColor.png",
+        "normal_texture": "res://kilnyard/chest/chest_Normal.png",
+        "_hub_purpose": "ORM material"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:59:30+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "save_scene",
+      "arguments": {
+        "path": "res://kilnyard/chest/chest_preview.tscn",
+        "_hub_purpose": "save preview scene"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 125
+    },
+    {
+      "at": "2026-12-07T08:59:30+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "focus_node",
+      "arguments": {
+        "node_path": "chest",
+        "view": "three_quarter",
+        "fill": 0.8,
+        "_hub_purpose": "frame the model"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 250
+    },
+    {
+      "at": "2026-12-07T08:59:31+00:00",
+      "stage": "engine",
+      "version": 1,
+      "app": "godot",
+      "tool": "get_editor_screenshot",
+      "arguments": {
+        "save_path": "res://kilnyard/.hub_screens/chest_v1.png",
+        "source": "viewport_3d",
+        "_hub_purpose": "3D viewport screenshot"
+      },
+      "ok": true,
+      "blocked": false,
+      "duration_ms": 358
+    }
+  ]
+}

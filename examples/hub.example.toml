@@ -1,0 +1,59 @@
+# Copy to hub.toml and edit the paths. ${VAR} is read from the environment.
+workspace = "D:/hub-work"          # one folder per asset is created here
+
+[stages]
+model = "blender_pro"              # or "blender_official" (Blender Lab MCP, Blender 5.1+)
+texture = "painter_pro"
+engine = "godot_pro"
+
+[servers.blender_pro]              # Blender MCP Pro: the server.py from the download
+command = "python"
+args = ["C:/tools/blender-mcp-pro/server/server.py"]
+# EAGER=1 registers every tool category at start (the hub needs export/io tools).
+# The Gumroad (subscription) build checks BLENDER_MCP_PRO_LICENSE; the itch build does not.
+env = { BLENDER_MCP_PRO_EAGER = "1", BLENDER_MCP_PRO_LICENSE = "${BLENDER_MCP_PRO_LICENSE}" }
+
+[servers.blender_official]         # Blender Lab MCP (not yet run against a live server, see docs)
+command = "uvx"
+args = ["blender-mcp-lab"]         # placeholder: use the launch command from the Blender Lab README
+env = { BLENDER_MCP_PORT = "9876" }
+
+[servers.painter_pro]              # MCP Pro for Painter
+command = "python"
+args = ["-m", "server.main", "--mode", "default"]
+cwd = "${PAINTER_MCP_PRO_DIR}"     # e.g. C:/tools/mcp-pro-for-painter, or a checkout with unreleased fixes
+
+[servers.godot_pro]                # Godot MCP Pro: the Node server (default "full" mode)
+command = "node"
+args = ["${GODOT_MCP_PRO_DIR}/server/build/index.js"]   # keep the editor addon of the same version
+# The hub adds GODOT_MCP_PROJECT=<[godot] project_dir>, GODOT_MCP_EXCLUSIVE=1 and
+# GODOT_MCP_CONNECT_WAIT_MS=30000 here (newer servers: bind to that editor alone, wait for it to
+# connect; 1.18.1 ignores them). Set them in env to override, or [godot] bind_editor = false.
+
+[godot]
+project_dir = "D:/godot/my-game"   # the project open in the Godot editor
+
+[adapters.painter_pro]
+resolution = 2048
+bake_timeout = 600
+preview_size = [1280, 720]
+# new_tools = false   # newer servers: textures_only export and a framed preview; false = the 1.3.2 way
+
+[adapters.godot_pro]
+import_timeout = 120
+view = "three_quarter"             # focus_node angle for the review screenshot
+fill = 0.8
+# new_tools = false   # wait_for_import, set_material_3d(orm_texture), focus_node; false = the 1.18.1 way
+# (if a new tool is missing or misbehaves, the hub uses the old way anyway and notes it in the manifest)
+
+[checks]
+max_triangles = 2000
+min_size_m = 0.05
+max_size_m = 5.0
+texture_required = ["BaseColor", "Normal", "ORM"]
+texture_max_px = 2048
+
+[guard]
+enabled = true
+# allowed_roots = ["D:/extra/folder"]     # the workspace and the Godot project are always allowed
+# allow_tools = ["painter_pro.execute_js"]  # let a tool through unchecked (not recommended)

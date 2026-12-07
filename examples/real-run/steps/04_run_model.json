@@ -1,0 +1,4 @@
+[
+ {"tool": "stage_run", "args": {"asset_id": "treasure-chest", "stage": "model", "params": {"object": "Chest"}}},
+ {"tool": "stage_review", "args": {"asset_id": "treasure-chest", "stage": "model"}, "label": "model_v1_review"}
+]

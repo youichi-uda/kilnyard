@@ -1,0 +1,5 @@
+[
+ {"tool": "stage_approve", "args": {"asset_id": "chest", "stage": "engine", "comment": "Godot で ORM マテリアル込みで表示OK（実機テスト）"}},
+ {"tool": "review_sheet", "label": "review_sheet", "args": {"asset_id": "chest"}},
+ {"tool": "pipeline_status", "args": {"asset_id": "chest"}}
+]

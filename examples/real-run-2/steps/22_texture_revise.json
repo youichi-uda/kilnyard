@@ -1,0 +1,7 @@
+[
+ {"tool": "stage_revise", "args": {"asset_id": "chest", "stage": "texture", "note": "もう少し明るい木目に（v1 のプレビューは Painter が最小化されていて撮れなかったので撮り直しも兼ねる）", "restore": "result"}},
+ {"tool": "hub_call", "args": {"asset_id": "chest", "stage": "texture", "tool": "list_layers", "arguments": {}}},
+ {"tool": "hub_call", "args": {"asset_id": "chest", "stage": "texture", "tool": "apply_smart_material", "arguments": {"material_name": "Wood Beech Veined"}}},
+ {"tool": "stage_run", "args": {"asset_id": "chest", "stage": "texture"}},
+ {"tool": "stage_review", "label": "texture_v2_review", "args": {"asset_id": "chest", "stage": "texture"}}
+]

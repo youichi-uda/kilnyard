@@ -1,0 +1,55 @@
+[project]
+name = "kilnyard"
+version = "0.1.0"
+description = "Human-in-the-loop asset pipeline hub: Blender -> Painter -> Godot over MCP, with manifest, checks and rollback"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "abyo software" }]
+keywords = ["mcp", "model-context-protocol", "blender", "substance-painter", "godot", "3d", "asset-pipeline", "gamedev"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+dependencies = [
+    "mcp>=1.2.0,<2",
+    "pillow>=10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "anyio>=4"]
+
+[project.urls]
+Homepage = "https://github.com/youichi-uda/kilnyard"
+Source = "https://github.com/youichi-uda/kilnyard"
+Issues = "https://github.com/youichi-uda/kilnyard/issues"
+Changelog = "https://github.com/youichi-uda/kilnyard/blob/main/CHANGELOG.md"
+
+[project.scripts]
+kilnyard = "kilnyard.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kilnyard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["docs/media", "examples/video/raw", ".github"]

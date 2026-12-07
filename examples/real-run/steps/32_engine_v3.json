@@ -1,0 +1,5 @@
+[
+ {"tool": "stage_revise", "args": {"asset_id": "chest", "stage": "engine", "note": "スクショが再インポート中のダイアログと重なったので撮り直し", "restore": "start"}},
+ {"tool": "stage_run", "args": {"asset_id": "chest", "stage": "engine"}},
+ {"tool": "stage_review", "label": "engine_review_v3", "args": {"asset_id": "chest", "stage": "engine"}}
+]

@@ -1,0 +1,6 @@
+[
+ {"tool": "stage_approve", "args": {"asset_id": "chest", "stage": "model", "comment": "蓋の丸みOK（実機テスト: 元締め経由でユーザー承認済みの通し）"}},
+ {"tool": "stage_begin", "args": {"asset_id": "chest", "stage": "texture"}},
+ {"tool": "hub_call", "args": {"asset_id": "chest", "stage": "texture", "tool": "list_texture_sets", "arguments": {}}},
+ {"tool": "hub_call", "args": {"asset_id": "chest", "stage": "texture", "tool": "search_resources", "arguments": {"query": "wood"}}}
+]

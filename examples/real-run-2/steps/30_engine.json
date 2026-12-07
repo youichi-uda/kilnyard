@@ -1,0 +1,6 @@
+[
+ {"tool": "stage_approve", "args": {"asset_id": "chest", "stage": "texture", "comment": "明るい木目OK（実機テスト 2 回目）"}},
+ {"tool": "stage_begin", "args": {"asset_id": "chest", "stage": "engine"}},
+ {"tool": "stage_run", "args": {"asset_id": "chest", "stage": "engine"}},
+ {"tool": "stage_review", "label": "engine_v1_review", "args": {"asset_id": "chest", "stage": "engine"}}
+]
