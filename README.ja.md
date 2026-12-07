@@ -1,10 +1,12 @@
 # Kilnyard
 
+[![CI](https://github.com/youichi-uda/kilnyard/actions/workflows/ci.yml/badge.svg)](https://github.com/youichi-uda/kilnyard/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/youichi-uda/kilnyard)](https://github.com/youichi-uda/kilnyard/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+
 > 文章の指示から、ゲームで使える 3D アセットまで。使い慣れた AI で、工程ごとに人が止めて確かめる。
 
 ![Kilnyard のデモ: Blender で宝箱を作り、「蓋をもう少し丸く」で v2 になり、Painter でテクスチャ、Godot で表示、最後に確認シート](docs/media/kilnyard-demo.gif)
 
-*45 秒の動画（1920x1080 と 1080x1080）は [v0.1.0 のリリース](../../releases/tag/v0.1.0) にあります。
+*45 秒の動画（1920x1080 と 1080x1080）は [v0.1.0 のリリース](https://github.com/youichi-uda/kilnyard/releases/tag/v0.1.0) にあります。
 どのコマも、実際の通しの中で各アプリのスクリーンショット機能から撮ったものです（[examples/video](examples/video/)）。*
 
 [English README](README.md)
@@ -52,7 +54,7 @@ Python 3.10 以上。Windows 11 で実機確認、CI では Linux でもテス�
 ## インストールと設定
 
 ```bash
-git clone <このリポジトリ> kilnyard
+git clone https://github.com/youichi-uda/kilnyard.git
 cd kilnyard
 python -m venv .venv
 .venv/Scripts/pip install -e .        # Linux/macOS: .venv/bin/pip install -e .

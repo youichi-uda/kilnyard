@@ -20,7 +20,7 @@ ports to talk to their apps (for example Godot MCP Pro uses 6505–6514 on local
 ## Reporting a vulnerability
 
 Please do not open a public issue for a security problem. Use GitHub's
-[private vulnerability reporting](../../security/advisories/new) for this repository, with the steps to reproduce,
+[private vulnerability reporting](https://github.com/youichi-uda/kilnyard/security/advisories/new) for this repository, with the steps to reproduce,
 the versions, and what an attacker would need to control (the prompt, a file, the network).
 
 You can expect an answer within two weeks. Supported version: the latest release.

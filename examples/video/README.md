@@ -1,7 +1,7 @@
 # Kilnyard 45-second video (2026-12-07)
 
 The videos and the raw frames are **not in the git repository** (they would make every clone
-about 35 MB heavier). They are attached to the GitHub Release `v0.1.0`:
+about 35 MB heavier). They are attached to the GitHub Release [v0.1.0](https://github.com/youichi-uda/kilnyard/releases/tag/v0.1.0):
 
 | Release file | What |
 |---|---|

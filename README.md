@@ -1,10 +1,12 @@
 # Kilnyard
 
+[![CI](https://github.com/youichi-uda/kilnyard/actions/workflows/ci.yml/badge.svg)](https://github.com/youichi-uda/kilnyard/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/youichi-uda/kilnyard)](https://github.com/youichi-uda/kilnyard/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+
 > From a text brief to a game-ready 3D asset with the AI you already use, with a human stop at every stage.
 
 ![Kilnyard demo: Blender builds a chest, "make the lid a bit rounder" gives v2, Painter textures it, Godot shows it, and the review sheet](docs/media/kilnyard-demo.gif)
 
-*45-second video (1920x1080 and 1080x1080) on the [v0.1.0 release page](../../releases/tag/v0.1.0).
+*45-second video (1920x1080 and 1080x1080) on the [v0.1.0 release page](https://github.com/youichi-uda/kilnyard/releases/tag/v0.1.0).
 Every frame comes from the apps' own screenshot tools during a real run: see [examples/video](examples/video/).*
 
 [日本語の README](README.ja.md)
@@ -54,7 +56,7 @@ Python 3.10+. Tested on Windows 11; the tests also run on Linux in CI.
 ## Install
 
 ```bash
-git clone <this repository> kilnyard
+git clone https://github.com/youichi-uda/kilnyard.git
 cd kilnyard
 python -m venv .venv
 .venv/Scripts/pip install -e .        # Linux/macOS: .venv/bin/pip install -e .
